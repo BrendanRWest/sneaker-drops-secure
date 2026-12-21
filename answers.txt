@@ -6,3 +6,5 @@
 8. "sneakerId": 16,
 
 15. I believe I need to receive a new token first
+
+18. The token is invalid and therefore I cannot be authenticated

@@ -4,3 +4,5 @@
 4. There should be authentication before a user is allowed to add a new sneaker.
 
 8. "sneakerId": 16,
+
+15. I believe I need to receive a new token first

@@ -2,6 +2,7 @@ package com.pluralsight.sneakerdrops.controllers;
 
 import com.pluralsight.sneakerdrops.models.Brand;
 import com.pluralsight.sneakerdrops.service.BrandService;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -12,6 +13,7 @@ import java.util.List;
 // Brands are their own resource, so they get their own controller: one controller per resource.
 @RestController
 @RequestMapping("/brands")
+@PreAuthorize("permitAll()")
 public class BrandController {
 
     private final BrandService brandService;

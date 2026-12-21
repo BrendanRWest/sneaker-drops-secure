@@ -1,0 +1,4 @@
+3. "sub": "brendanwest"
+"auth": "ROLE_USER,FACTOR_PASSWORD",
+
+4. There should be authentication before a user is allowed to add a new sneaker.
